@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@netmind/arena-cli": "^0.7.2"
+  }
+}
